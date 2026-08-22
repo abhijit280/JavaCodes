@@ -4,7 +4,8 @@ public class Bmw extends CarAutoShowroom{
 //	String carModelName;
 //	int fuelCapacity;
 //	String typeOfEngine;
-	public Bmw(String carModelName,int fuelCapacity,String typeOfEngine) {
+	public Bmw(String brand,String carModelName,int fuelCapacity,String typeOfEngine) {
+		super.brand = brand;
 		super.carModelName = carModelName;
 		super.fuelCapacity = fuelCapacity;
 		super.typeOfEngine = typeOfEngine;
